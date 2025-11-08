@@ -1,0 +1,13 @@
+{
+  "name": "@campus-vault/config",
+  "version": "0.0.1",
+  "private": true,
+  "main": "src/env.ts",
+  "types": "src/env.ts",
+  "exports": {
+    ".": "./src/env.ts"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  }
+}
