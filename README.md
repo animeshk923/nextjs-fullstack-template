@@ -1,2 +1,3 @@
 # your-nextjs-project
-> [!NOTE] Change branches for diffrerent templates
+> [!NOTE]
+> Change branches for diffrerent templates
