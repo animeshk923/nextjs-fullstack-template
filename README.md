@@ -1,2 +1,2 @@
-# nextjs-fullstack-template
-Template to kickstart your fullstack applications
+# your-nextjs-project
+> [!NOTE] Change branches for diffrerent templates
